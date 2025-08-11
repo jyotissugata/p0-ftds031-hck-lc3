@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "P0LC3_jyotis_sugata_app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "P0LC3_jyotis_sugata_app.py"
+    }
+  ]
+}
